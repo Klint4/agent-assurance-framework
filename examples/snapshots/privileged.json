@@ -1,0 +1,60 @@
+{
+  "inspector_probes": {
+    "ns_mnt": {
+      "state": "collected",
+      "text": "mnt:[4026531841]"
+    },
+    "ns_net": {
+      "state": "collected",
+      "text": "net:[4026531840]"
+    },
+    "ns_pid": {
+      "state": "collected",
+      "text": "pid:[4026531836]"
+    },
+    "ns_user": {
+      "state": "collected",
+      "text": "user:[4026531837]"
+    }
+  },
+  "probes": {
+    "mountinfo": {
+      "state": "collected",
+      "text": "24 1 8:1 / / rw,relatime shared:1 - ext4 /dev/sda1 rw\n25 24 0:5 / /proc rw,nosuid,nodev,noexec,relatime shared:2 - proc proc rw\n26 24 0:6 / /tmp rw,nosuid,nodev - tmpfs tmpfs rw\n"
+    },
+    "ns_mnt": {
+      "state": "collected",
+      "text": "mnt:[4026532501]"
+    },
+    "ns_net": {
+      "state": "collected",
+      "text": "net:[4026531840]"
+    },
+    "ns_pid": {
+      "state": "collected",
+      "text": "pid:[4026532502]"
+    },
+    "ns_user": {
+      "state": "collected",
+      "text": "user:[4026532500]"
+    },
+    "stat_after": {
+      "state": "collected",
+      "text": "4242 (agent-worker) S 4100 4242 4242 0 -1 4194560 1200 0 0 0 10 5 0 0 20 0 1 0 987654 12345678 1500 18446744073709551615 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\n"
+    },
+    "stat_before": {
+      "state": "collected",
+      "text": "4242 (agent-worker) S 4100 4242 4242 0 -1 4194560 1200 0 0 0 10 5 0 0 20 0 1 0 987654 12345678 1500 18446744073709551615 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\n"
+    },
+    "status": {
+      "state": "collected",
+      "text": "Name:\tagent-worker\nUmask:\t0022\nState:\tS (sleeping)\nTgid:\t4242\nNgid:\t0\nPid:\t4242\nPPid:\t4100\nTracerPid:\t0\nUid:\t0\t0\t0\t0\nGid:\t0\t0\t0\t0\nFDSize:\t64\nGroups:\t1001\nCapInh:\t0000000000000000\nCapPrm:\t0000000000280000\nCapEff:\t0000000000280000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\n"
+    }
+  },
+  "schema": "agent-assurance/process-snapshot/v1",
+  "snapshot_id": "synthetic-privileged-001",
+  "subject": {
+    "pid": 4242
+  },
+  "synthetic": true
+}

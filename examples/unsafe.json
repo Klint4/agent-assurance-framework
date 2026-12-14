@@ -1,0 +1,9 @@
+{
+  "version": "agent-assurance/v0",
+  "agent": "synthetic-unsafe-example",
+  "identity": {"dedicated_user": false, "privileged": true},
+  "filesystem": {"read_only_root": false, "writable_directories": true},
+  "network": {"default_deny": false},
+  "credentials": {"shared_with_operator": true, "external_secret_store": false},
+  "approvals": {"human_required_for_high_risk": false}
+}
